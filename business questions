@@ -13,3 +13,12 @@ B. questions
 - How did transportation costs change across shipment cohorts?
 - How did missing deliveries trend by shipment creation month?
 important: This relationship analyzes shipments by creation date, not delivery date. We'll handle delivery-event dates separately when we build those analyses.
+
+we'll build these using DAX.
+Our first DAX measures will be:
+1. Total Shipments
+2. Missing Deliveries
+3. Missing Delivery Rate %
+4. On-Time Delivery %
+5. Total Transportation Cost
+6. Average Cost per Shipment
