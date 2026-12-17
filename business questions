@@ -1,6 +1,14 @@
-### answer questions such as:
+A. answer questions such as:
  - Which carrier has the highest missing delivery rate?
  - Which fulfillment center has the most delayed shipments?
  - What is the transportation cost associated with missing deliveries?
  - Which carriers generate the most escalations?
  - How long does it take to resolve delivery exceptions?
+
+creating a date table in power bi to understand and connect it to shipments table as a date can have multiple shipments therefore the connection will be 1 to many.
+to answer questions 
+B. questions
+- How many shipments were created each month?
+- How did carrier performance change over time?
+- How did transportation costs change across shipment cohorts?
+- How did missing deliveries trend by shipment creation month?
