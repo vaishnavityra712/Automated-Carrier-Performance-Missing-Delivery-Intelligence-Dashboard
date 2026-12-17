@@ -1,0 +1,8 @@
+You should now have these columns:
+| Column	      |          Purpose  
+| Date	        |          Calendar date
+| Year	        |          Annual analysis
+| Month Number	|          Month sorting
+| Month         |          Monthly reporting
+| Quarter	      |          Quarterly reporting
+| Year-Month  	|          Monthly trend analysis
