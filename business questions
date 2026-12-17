@@ -12,3 +12,4 @@ B. questions
 - How did carrier performance change over time?
 - How did transportation costs change across shipment cohorts?
 - How did missing deliveries trend by shipment creation month?
+important: This relationship analyzes shipments by creation date, not delivery date. We'll handle delivery-event dates separately when we build those analyses.
